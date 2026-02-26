@@ -1,10 +1,18 @@
-import { render, createElement } from "./framework/render";
-function HelloWorld() {
-  return createElement(
-    "h1",
-    { style: { color: "red" }, onClick: () => alert("Это наш фреймворк") },
-    "Hello World!!!"
-  );
+import 'bootstrap/dist/css/bootstrap.min.css';
+import { ContactForm } from "./components/ContactForm";
+import { createElement } from "./framework/render";
+import { registerComponent } from "./framework/state";
+
+function App() {
+  return createElement("div", {}, ContactForm());
 }
-render(HelloWorld, "app");
-console.log(1);
+
+function init() {
+  registerComponent(App, "app");
+}
+
+if (document.readyState === "loading") {
+  document.addEventListener("DOMContentLoaded", init);
+} else {
+  init();
+}

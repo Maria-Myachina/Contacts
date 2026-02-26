@@ -1,0 +1,52 @@
+{
+  "contacts": [
+    {
+      "id": "1",
+      "name": "Василий",
+      "surname": "Морозов",
+      "number": "+7223352322",
+      "email": "morozov@box.com",
+      "contactType": "home",
+      "gender": "man"
+    },
+    {
+      "id": "VD0oX0c"
+    },
+    {
+      "name": "Kate",
+      "surname": "",
+      "number": "",
+      "email": "",
+      "contactType": "",
+      "gender": "",
+      "id": "QyWdAO7"
+    },
+    {
+      "name": "Mary",
+      "surname": "",
+      "number": "",
+      "email": "",
+      "contactType": "",
+      "gender": "",
+      "id": "jAe1Vct"
+    },
+    {
+      "name": "Alena",
+      "surname": "",
+      "number": "",
+      "email": "",
+      "contactType": "",
+      "gender": "",
+      "id": "4s08qm2"
+    },
+    {
+      "name": "Vika",
+      "surname": "",
+      "number": "",
+      "email": "",
+      "contactType": "",
+      "gender": "",
+      "id": "xTnO4tm"
+    }
+  ]
+}
