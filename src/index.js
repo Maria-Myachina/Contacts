@@ -1,11 +1,8 @@
-import 'bootstrap/dist/css/bootstrap.min.css';
-import { ContactForm } from "./components/ContactForm";
-import { createElement } from "./framework/render";
+import "bootstrap/dist/css/bootstrap.min.css";
+import {App} from "./App.js";
 import { registerComponent } from "./framework/state";
 
-function App() {
-  return createElement("div", {}, ContactForm());
-}
+
 
 function init() {
   registerComponent(App, "app");
